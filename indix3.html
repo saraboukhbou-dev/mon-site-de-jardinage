@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogue - GreenNest</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+    <script src="chatbot-pepiniere.js"></script>
+ <!--bar-->
+  <div class="top-bar">
+    <div class="marquee">
+      <span class="sep">🚚Livraison gratuite partout au maroc</span>    
+      <span class="sep">🛒Achetez en toute confiance</span> 
+      <span class="sep">🎍Decouvrez nos meilleures offres- satisfaction garantie 100%</span>
+    </div>
+  </div>
+  
+<!--navbar-->
+  <div id="navbar1">
+    <img src="img/LOGO.png" alt="logo" width="100">
+
+    <!-- Bouton burger -->
+    <button class="burger-btn" id="burgerBtn" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div id="navbar2">
+      <ul>
+        <li><a href="index.html" onclick="closeMenu()"><i class="fa-solid fa-house-chimney"></i>ACCUEIL</a></li>
+        <li><a href="indix2.html" onclick="closeMenu()"><i class="fa-solid fa-helmet-safety"></i>SERVICE</a></li>
+        <li><a href="indix3.html" onclick="closeMenu()"><i class="fa-solid fa-seedling"></i>CATALOGUE</a></li>
+        <li><a href="indix4.html" onclick="closeMenu()"><i class="fa-solid fa-users"></i>ÉQUIPES</a></li>
+        <li><a href="indix5.html" onclick="closeMenu()"><i class="fa-solid fa-phone"></i>CONTACT</a></li>
+      </ul>
+    </div>
+     <div class="social-icons">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+  </div>
+
+  <!-- Overlay Menu -->
+  <div class="menu-overlay" id="menuOverlay" onclick="closeMenu()"></div>
+
+<!-- SECTION CATALOGUE -->
+<section class="catalogue-section">
+    
+    <h1 class="catalogue-title">Notre Catalogue</h1>
+
+    <!-- FILTER MENU -->
+    <div class="filter-menu">
+        <ul>
+            <li class="list active" data-filter="TOUS">Tous les produits</li>
+            <li class="list" data-filter="arbres-arbustes">Arbres & Arbustes</li>
+            <li class="list" data-filter="arbres-fruitiers">Arbres Fruitiers</li>
+            <li class="list" data-filter="fleurs">Fleurs</li>
+            <li class="list" data-filter="outils">Outils de Jardinage</li>
+            <li class="list" data-filter="terre">Terre & Substrats</li>
+            <li class="list" data-filter="pots">Pots & Contenants</li>
+        </ul>
+    </div>
+
+    <!-- PRODUCTS GRID -->
+    <div class="products-grid" id="productsGrid">
+        
+        <!-- ARBRES & ARBUSTES (8 produits) -->
+        <div class="product-item" data-category="arbres-arbustes">
+            <div class="product-image">
+                <img src="img3/Acacia arbre.jpg" alt="Acacia">
+                <span class="category-badge">Arbres</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Acacia</h3>
+                <div class="price-box">
+                    <span class="old-price">800 DH</span>
+                    <span class="price">680 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Acacia', 680)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="arbres-arbustes">
+            <div class="product-image">
+                <img src="img3/Cyprès arbre.jpg" alt="Cyprès">
+                <span class="category-badge">Arbres</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Cyprès</h3>
+                <div class="price-box">
+                    <span class="price">450 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Cyprès', 450)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="arbres-arbustes">
+            <div class="product-image">
+                <img src="img3/Laurier rose arbuste.jpg" alt="Laurier Rose">
+                <span class="category-badge">Arbuste</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Laurier Rose</h3>
+                <div class="price-box">
+                    <span class="price">220 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Laurier Rose', 220)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="arbres-arbustes">
+            <div class="product-image">
+                <img src="img3/Lavande arbuste.jpg" alt="Lavande">
+                <span class="category-badge">Arbuste</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Lavande</h3>
+                <div class="price-box">
+                    <span class="price">380 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Lavande', 380)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="arbres-arbustes">
+            <div class="product-image">
+                <img src="img3/myrte2.jpg" alt="Myrte">
+                <span class="category-badge">Arbuste</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Myrte</h3>
+                <div class="price-box">
+                    <span class="old-price">400 DH</span>
+                    <span class="price">320 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Myrte', 320)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="arbres-arbustes">
+            <div class="product-image">
+                <img src="img3/olivier arbres.jpg" alt="Olivier">
+                <span class="category-badge">Arbres</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Olivier</h3>
+                <div class="price-box">
+                    <span class="price">180 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Olivier', 180)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="arbres-arbustes">
+            <div class="product-image">
+                <img src="img3/palmier arbre.jpg" alt="Palmier Phoenix">
+                <span class="category-badge">Arbres</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Palmier Phoenix</h3>
+                <div class="price-box">
+                    <span class="price">850 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Palmier Phoenix', 850)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="arbres-arbustes">
+            <div class="product-image">
+                <img src="img3/pin arbre.jpg" alt="Pin">
+                <span class="category-badge">Arbres</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Pin</h3>
+                <div class="price-box">
+                    <span class="price">280 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Pin', 280)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- ARBRES FRUITIERS (5 produits) -->
+        <div class="product-item" data-category="arbres-fruitiers">
+            <div class="product-image">
+                <img src="img3/Abricotier arbres fruits.jpg" alt="Abricotier">
+                <span class="category-badge">Fruitiers</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Abricotier</h3>
+                <div class="price-box">
+                    <span class="price">450 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Abricotier', 450)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="arbres-fruitiers">
+            <div class="product-image">
+                <img src="img3/Pommier arbres fruits.jpg" alt="Pommier">
+                <span class="category-badge">Fruitiers</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Pommier</h3>
+                <div class="price-box">
+                    <span class="price">420 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Pommier', 420)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="arbres-fruitiers">
+            <div class="product-image">
+                <img src="img3/Figuier arbres fruits.jpg" alt="Figuier">
+                <span class="category-badge">Fruitiers</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Figuier</h3>
+                <div class="price-box">
+                    <span class="old-price">420 DH</span>
+                    <span class="price">380 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Figuier', 380)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="arbres-fruitiers">
+            <div class="product-image">
+                <img src="img3/Grenadier arbres fruits.jpg" alt="Grenadier">
+                <span class="category-badge">Fruitiers</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Grenadier</h3>
+                <div class="price-box">
+                    <span class="price">350 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Grenadier', 350)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="arbres-fruitiers">
+            <div class="product-image">
+                <img src="img3/oranger arbres fruits.jpg" alt="Oranger">
+                <span class="category-badge">Fruitiers</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Oranger</h3>
+                <div class="price-box">
+                    <span class="price">480 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Oranger', 480)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- FLEURS (5 produits) -->
+        <div class="product-item" data-category="fleurs">
+            <div class="product-image">
+                <img src="img3/Géranium fleurs.jpg" alt="Géranium">
+                <span class="category-badge">Fleurs</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Géranium</h3>
+                <div class="price-box">
+                    <span class="price">150 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Géranium', 150)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="fleurs">
+            <div class="product-image">
+                <img src="img3/jasmine2.jpg" alt="Jasmine">
+                <span class="category-badge">Fleurs</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Jasmine</h3>
+                <div class="price-box">
+                    <span class="old-price">200 DH</span>
+                    <span class="price">150 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Jasmine', 150)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="fleurs">
+            <div class="product-image">
+                <img src="img3/Orchidée fleurs.jpg" alt="Orchidée">
+                <span class="category-badge">Fleurs</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Orchidée</h3>
+                <div class="price-box">
+                    <span class="price">90 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Orchidée', 90)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="fleurs">
+            <div class="product-image">
+                <img src="img3/rose fleurs.jpg" alt="Rose">
+                <span class="category-badge">Fleurs</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Rose</h3>
+                <div class="price-box">
+                    <span class="price">120 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Rose', 120)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="fleurs">
+            <div class="product-image">
+                <img src="img3/Violette fleurs.jpg" alt="Violette">
+                <span class="category-badge">Fleurs</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Violette (pack 5)</h3>
+                <div class="price-box">
+                    <span class="price">100 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Violette pack 5', 100)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- OUTILS DE JARDINAGE (7 produits) -->
+        <div class="product-item" data-category="outils">
+            <div class="product-image">
+                <img src="img3/Arrosoir les outiles.jpg" alt="Arrosoir">
+                <span class="category-badge">Outils</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Arrosoir</h3>
+                <div class="price-box">
+                    <span class="price">320 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Arrosoir', 320)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="outils">
+            <div class="product-image">
+                <img src="img3/Brouette les outiles.jpg" alt="Brouette">
+                <span class="category-badge">Outils</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Brouette</h3>
+                <div class="price-box">
+                    <span class="price">180 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Brouette', 180)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="outils">
+            <div class="product-image">
+                <img src="img3/Bêche les outiles.jpg" alt="Bêche">
+                <span class="category-badge">Outils</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Bêche</h3>
+                <div class="price-box">
+                    <span class="price">90 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Bêche', 90)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="outils">
+            <div class="product-image">
+                <img src="img3/Gants de jardinage les outiles.jpg" alt="Gants">
+                <span class="category-badge">Outils</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Gants de Jardinage</h3>
+                <div class="price-box">
+                    <span class="price">45 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Gants Jardinage', 45)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="outils">
+            <div class="product-image">
+                <img src="img3/Râteau les outiles.jpg" alt="Râteau">
+                <span class="category-badge">Outils</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Râteau</h3>
+                <div class="price-box">
+                    <span class="price">75 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Râteau', 75)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="outils">
+            <div class="product-image">
+                <img src="img3/Sécateur les outiles.jpg" alt="Sécateur">
+                <span class="category-badge">Outils</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Sécateur</h3>
+                <div class="price-box">
+                    <span class="price">65 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Sécateur', 65)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="outils">
+            <div class="product-image">
+                <img src="img3/tuyeau d'ARROSAGE.jpg" alt="Tuyau">
+                <span class="category-badge">Outils</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Tuyau d'Arrosage 20m</h3>
+                <div class="price-box">
+                    <span class="old-price">250 DH</span>
+                    <span class="price">195 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Tuyau 20m', 195)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- TERRE & SUBSTRATS (5 produits) -->
+        <div class="product-item" data-category="terre">
+            <div class="product-image">
+                <img src="img3/composte.jpg" alt="Compost">
+                <span class="category-badge">Terre</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Compost</h3>
+                <div class="price-box">
+                    <span class="price">60 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Compost', 60)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="terre">
+            <div class="product-image">
+                <img src="img3/Terre végétale la terre.jpg" alt="Terre végétale">
+                <span class="category-badge">Terre</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Terre végétale</h3>
+                <div class="price-box">
+                    <span class="price">75 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Terre végétale', 75)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="terre">
+            <div class="product-image">
+                <img src="img3/Terreau pour cactus la terrre.jpg" alt="Terreau cactus">
+                <span class="category-badge">Terre</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Terreau pour cactus 5kg</h3>
+                <div class="price-box">
+                    <span class="price">95 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Terreau cactus 5kg', 95)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="terre">
+            <div class="product-image">
+                <img src="img3/Terreau pour plantes fleuries la terre.jpg" alt="Terreau">
+                <span class="category-badge">Terre</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Terreau</h3>
+                <div class="price-box">
+                    <span class="price">40 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Terreau', 40)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="terre">
+            <div class="product-image">
+                <img src="img3/Tourbe la terre.jpg" alt="Tourbe">
+                <span class="category-badge">Terre</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Tourbe 10L</h3>
+                <div class="price-box">
+                    <span class="price">85 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Tourbe 10L', 85)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- POTS & CONTENANTS (5 produits) -->
+        <div class="product-item" data-category="pots">
+            <div class="product-image">
+                <img src="img3/Bacs de plantation les potes.jpg" alt="Bacs plantation">
+                <span class="category-badge">Pots</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Bacs de plantation 30cm</h3>
+                <div class="price-box">
+                    <span class="price">120 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Bacs plantation 30cm', 120)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="pots">
+            <div class="product-image">
+                <img src="img3/Pots en plastique lES POTES.jpg" alt="Pots plastique">
+                <span class="category-badge">Pots</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Pots en plastique</h3>
+                <div class="price-box">
+                    <span class="old-price">180 DH</span>
+                    <span class="price">150 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Pots plastique', 150)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="pots">
+            <div class="product-image">
+                <img src="img3/Pots en terre cuite LES POTES.jpg" alt="Pots terre cuite">
+                <span class="category-badge">Pots</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Pots en terre cuite 80cm</h3>
+                <div class="price-box">
+                    <span class="price">280 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Pots terre cuite 80cm', 280)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="pots">
+            <div class="product-image">
+                <img src="img3/Pots suspendus les potes.jpg" alt="Pot Suspendu">
+                <span class="category-badge">Pots</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Pot Suspendu Macramé</h3>
+                <div class="price-box">
+                    <span class="price">95 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Pot Suspendu', 95)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="pots">
+            <div class="product-image">
+                <img src="img3/pots.jpg" alt="Bac Potager">
+                <span class="category-badge">Pots</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">Bac Potager Surélevé</h3>
+                <div class="price-box">
+                    <span class="price">450 DH</span>
+                </div>
+                <button class="cart-btn" onclick="addToCart('Bac Potager', 450)">
+                    <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Cart Counter (Floating) -->
+<div class="cart-counter" id="cartCounter" onclick="viewCart()">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span class="cart-count" id="cartCount">0</span>
+</div>
+
+<!-- Lightbox Modal -->
+<div id="lightbox" class="lightbox">
+    <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+    <button class="lightbox-nav prev" onclick="changeLightbox(-1)">
+        <i class="fa-solid fa-chevron-left"></i>
+    </button>
+    <button class="lightbox-nav next" onclick="changeLightbox(1)">
+        <i class="fa-solid fa-chevron-right"></i>
+    </button>
+    <div class="lightbox-content">
+        <img id="lightbox-img" src="" alt="">
+        <div class="lightbox-caption">
+            <h3 id="lightbox-title"></h3>
+            <p id="lightbox-category"></p>
+        </div>
+    </div>
+    <div class="lightbox-counter">
+        <span id="current-image">1</span> / <span id="total-images">1</span>
+    </div>
+</div>
+
+  <!--footer-->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-box">
+        <h3>Contact</h3>
+        <p>📞 +212 647628897</p>
+        <p>✉️ GreenNest@gmail.com</p>
+        <div class="social">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-box">
+        <h3>Liens rapides</h3>
+        <ul>
+        <li><a href="index.html"><i class="fa-solid fa-home"></i> ACCUEIL</a></li>
+          <li><a href="indix2.html"><i class="fa-solid fa-helmet-safety"></i> SERVICES</a></li>
+          <li><a href="indix3.html"><i class="fa-solid fa-seedling"></i> CATALOGUE</a></li>
+          <li><a href="indix4.html"><i class="fa-solid fa-users"></i> ÉQUIPES</a></li>
+          <li><a href="indix5.html"><i class="fa-solid fa-phone"></i> CONTACT</a></li>
+        </ul>
+      </div>
+      <div class="footer-box">
+        <h3>Newsletter</h3>
+        <div class="subscribe">
+          <input type="email" placeholder="Votre email">
+          <button>S'abonner</button>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">© 2026 GreenNest.</p>
+  </footer>
+
+<!-- JAVASCRIPT -->
+<script>
+// Burger Menu
+const burgerBtn = document.getElementById('burgerBtn');
+const navbar2 = document.getElementById('navbar2');
+const overlay = document.getElementById('menuOverlay');
+
+function openMenu() {
+  navbar2.classList.add('open');
+  burgerBtn.classList.add('active');
+  overlay.classList.add('show');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeMenu() {
+  navbar2.classList.remove('open');
+  burgerBtn.classList.remove('active');
+  overlay.classList.remove('show');
+  document.body.style.overflow = '';
+}
+
+burgerBtn.addEventListener('click', () => {
+  navbar2.classList.contains('open') ? closeMenu() : openMenu();
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && navbar2.classList.contains('open')) closeMenu();
+});
+
+// Cart & Filter
+let cartItems = 0;
+let cartProducts = [];
+
+const filterBtns = document.querySelectorAll('.list');
+const products = document.querySelectorAll('.product-item');
+
+filterBtns.forEach(btn => {
+    btn.addEventListener('click', function() {
+        const filter = this.getAttribute('data-filter');
+        
+        filterBtns.forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        
+        products.forEach(product => {
+            const category = product.getAttribute('data-category');
+            
+            if (filter === 'TOUS' || category === filter) {
+                product.classList.remove('hide');
+            } else {
+                product.classList.add('hide');
+            }
+        });
+    });
+});
+
+function addToCart(productName, price) {
+    cartItems++;
+    cartProducts.push({ name: productName, price: price });
+    
+    document.getElementById('cartCount').textContent = cartItems;
+    
+    const counter = document.getElementById('cartCounter');
+    counter.classList.add('bounce');
+    setTimeout(() => counter.classList.remove('bounce'), 600);
+    
+    alert(`✅ "${productName}" ajouté au panier!\nPrix: ${price} DH\n\nTotal articles: ${cartItems}`);
+}
+
+function viewCart() {
+    if (cartItems === 0) {
+        alert('🛒 Votre panier est vide!');
+        return;
+    }
+    
+    let total = cartProducts.reduce((sum, item) => sum + item.price, 0);
+    let cartDetails = '🛒 Votre Panier:\n\n';
+    cartProducts.forEach((item, i) => {
+        cartDetails += `${i + 1}. ${item.name} - ${item.price} DH\n`;
+    });
+    cartDetails += `\n━━━━━━━━━━━━━━━━\nTotal: ${total} DH`;
+    
+    alert(cartDetails);
+}
+
+// ══════════════════════════════════════════
+// LIGHTBOX CAROUSEL
+// ══════════════════════════════════════════
+let currentImageIndex = 0;
+let currentCategoryImages = [];
+
+document.addEventListener('DOMContentLoaded', function() {
+    const productImages = document.querySelectorAll('.product-image img');
+    
+    productImages.forEach((img) => {
+        img.style.cursor = 'zoom-in';
+        img.addEventListener('click', function(e) {
+            e.stopPropagation();
+            
+            const productItem = this.closest('.product-item');
+            const category = productItem.getAttribute('data-category');
+            
+            const visibleProducts = Array.from(document.querySelectorAll('.product-item'))
+                .filter(p => !p.classList.contains('hide') && p.getAttribute('data-category') === category);
+            
+            currentCategoryImages = visibleProducts.map(p => ({
+                src: p.querySelector('.product-image img').src,
+                title: p.querySelector('.product-name').textContent,
+                category: p.querySelector('.category-badge').textContent
+            }));
+            
+            const clickedSrc = this.src;
+            currentImageIndex = currentCategoryImages.findIndex(img => img.src === clickedSrc);
+            
+            openLightbox();
+        });
+    });
+});
+
+function openLightbox() {
+    const lightbox = document.getElementById('lightbox');
+    lightbox.style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+    updateLightboxImage();
+}
+
+function closeLightbox() {
+    const lightbox = document.getElementById('lightbox');
+    lightbox.style.display = 'none';
+    document.body.style.overflow = '';
+}
+
+function changeLightbox(direction) {
+    currentImageIndex += direction;
+    
+    if (currentImageIndex >= currentCategoryImages.length) {
+        currentImageIndex = 0;
+    }
+    if (currentImageIndex < 0) {
+        currentImageIndex = currentCategoryImages.length - 1;
+    }
+    
+    updateLightboxImage();
+}
+
+function updateLightboxImage() {
+    const img = currentCategoryImages[currentImageIndex];
+    
+    document.getElementById('lightbox-img').src = img.src;
+    document.getElementById('lightbox-title').textContent = img.title;
+    document.getElementById('lightbox-category').textContent = img.category;
+    document.getElementById('current-image').textContent = currentImageIndex + 1;
+    document.getElementById('total-images').textContent = currentCategoryImages.length;
+}
+
+// Keyboard navigation
+document.addEventListener('keydown', function(e) {
+    const lightbox = document.getElementById('lightbox');
+    if (lightbox.style.display === 'flex') {
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') changeLightbox(-1);
+        if (e.key === 'ArrowRight') changeLightbox(1);
+    }
+});
+
+// Close on outside click
+document.getElementById('lightbox').addEventListener('click', function(e) {
+    if (e.target === this) {
+        closeLightbox();
+    }
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notre Équipe - GreenNest</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+<script src="chatbot-pepiniere.js"></script>
+ 
+  <!--bar-->
+  <div class="top-bar">
+    <div class="marquee">
+      <span class="sep">🚚Livraison gratuite partout au maroc</span>    
+      <span class="sep">🛒Achetez en toute confiance</span> 
+      <span class="sep">🎍Decouvrez nos meilleures offres- satisfaction garantie 100%</span>
+    </div>
+  </div>
+
+  <!--navbar-->
+  <div id="navbar1">
+    <img src="img/LOGO.png" alt="logo GreenNest">
+
+    <button class="burger-btn" id="burgerBtn" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div id="navbar2">
+      <ul>
+        <li><a href="index.html" onclick="closeMenu()"><i class="fa-solid fa-house-chimney"></i>ACCUEIL</a></li>
+        <li><a href="indix2.html" onclick="closeMenu()"><i class="fa-solid fa-helmet-safety"></i>SERVICE</a></li>
+        <li><a href="indix3.html" onclick="closeMenu()"><i class="fa-solid fa-seedling"></i>CATALOGUE</a></li>
+        <li><a href="indix4.html" onclick="closeMenu()"><i class="fa-solid fa-users"></i>ÉQUIPES</a></li>
+        <li><a href="indix5.html" onclick="closeMenu()"><i class="fa-solid fa-phone"></i>CONTACT</a></li>
+      </ul>
+    </div>
+
+    <div class="social-icons">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+  </div>
+
+  <div class="menu-overlay" id="menuOverlay" onclick="closeMenu()"></div>
+
+  <!-- HERO SECTION -->
+  <section class="equipes-hero" style="background-image: url('img3/equipes\ 3personne.jpg');">
+    <div class="hero-overlay">
+      <h1>Notre Équipe</h1>
+      <p>Des professionnels passionnés au service de vos espaces verts</p>
+    </div>
+  </section>
+
+  <!-- INTRO SECTION -->
+  <section class="intro-section">
+    <div class="intro-container">
+      <h2>Qui Sommes-Nous ?</h2>
+      <p>
+        Chez <strong>GreenNest</strong>, nous sommes une équipe de passionnés du jardinage et de l'aménagement paysager. 
+        Avec plus de <strong>15 ans d'expérience</strong>, nous mettons notre savoir-faire au service de vos projets 
+        pour transformer vos espaces extérieurs en véritables havres de paix.
+      </p>
+      <div class="stats">
+        <div class="stat-box">
+          <i class="fa-solid fa-users"></i>
+          <h3>12+</h3>
+          <p>Experts</p>
+        </div>
+        <div class="stat-box">
+          <i class="fa-solid fa-trophy"></i>
+          <h3>500+</h3>
+          <p>Projets Réalisés</p>
+        </div>
+        <div class="stat-box">
+          <i class="fa-solid fa-star"></i>
+          <h3>98%</h3>
+          <p>Satisfaction Client</p>
+        </div>
+        <div class="stat-box">
+          <i class="fa-solid fa-seedling"></i>
+          <h3>5000+</h3>
+          <p>Plantes Vendues</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM MEMBERS -->
+  <section class="team-section">
+    <div class="team-container">
+      <h2 class="section-title">Rencontrez Notre Équipe</h2>
+      
+      <div class="team-grid">
+        
+        <!-- Team Member 1 - Directeur Général -->
+        <div class="team-card">
+          <div class="card-image">
+            <img src="img3/baba.jpeg" alt="Youssef Benjelloun">
+            <div class="card-overlay">
+              <div class="social-links">
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-solid fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>Abdellah boukhbou</h3>
+            <p class="role">Directeur Général</p>
+            <p class="description">
+              Fondateur de GreenNest avec 20 ans d'expérience en aménagement paysager. 
+              Passionné par la création d'espaces verts durables.
+            </p>
+          </div>
+        </div>
+
+        <!-- Team Member 2 - Responsable Pépinière -->
+        <div class="team-card">
+          <div class="card-image">
+            <img src="img3/ahmed equipes.jpg" alt="Sanaa El Amrani">
+            <div class="card-overlay">
+              <div class="social-links">
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-solid fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>Ahmed darkawi</h3>
+            <p class="role">Responsable Pépinière</p>
+            <p class="description">
+              Experte en horticulture avec 12 ans d'expérience. 
+              Elle sélectionne avec soin chaque plante pour garantir leur qualité.
+            </p>
+          </div>
+        </div>
+
+        <!-- Team Member 3 - Chef d'Équipe Paysagiste -->
+        <div class="team-card">
+          <div class="card-image">
+            <img src="img3/wa2il.jpg" alt="Mehdi Fassi">
+            <div class="card-overlay">
+              <div class="social-links">
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-solid fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>Mehdi Fassi</h3>
+            <p class="role">Chef d'Équipe Paysagiste</p>
+            <p class="description">
+              Architecte paysagiste créatif, Mehdi transforme vos rêves 
+              en réalité avec des designs innovants et harmonieux.
+            </p>
+          </div>
+        </div>
+
+        <!-- Team Member 4 - Conseillère Jardinage -->
+        <div class="team-card">
+          <div class="card-image">
+            <img src="img3/ana.jpeg" alt="Laila Karimi">
+            <div class="card-overlay">
+              <div class="social-links">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-solid fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>Sara boukhbou</h3>
+            <p class="role">Conseillère Jardinage</p>
+            <p class="description">
+              Passionnée de botanique, Laila vous guide dans le choix 
+              et l'entretien de vos plantes avec expertise.
+            </p>
+          </div>
+        </div>
+
+        <!-- Team Member 5 - Technicien Irrigation -->
+        <div class="team-card">
+          <div class="card-image">
+            <img src="img3/abdo equipes.jpg" alt="Amine Tahiri">
+            <div class="card-overlay">
+              <div class="social-links">
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-solid fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>Amine Tahiri</h3>
+            <p class="role">Technicien Irrigation</p>
+            <p class="description">
+              Spécialiste des systèmes d'irrigation modernes et écologiques, 
+              Amine optimise l'arrosage de vos espaces verts.
+            </p>
+          </div>
+        </div>
+
+        <!-- Team Member 6 - Responsable Commercial -->
+        <div class="team-card">
+          <div class="card-image">
+            <img src="img3/smaia.jpg" alt="Imane Chakir">
+            <div class="card-overlay">
+              <div class="social-links">
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-solid fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>Imane Chakir</h3>
+            <p class="role">Responsable Commercial</p>
+            <p class="description">
+              À l'écoute de vos besoins, Imane vous accompagne 
+              dans tous vos projets avec professionnalisme.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BEFORE/AFTER VIDEO SECTION -->
+  <section class="before-after-section">
+    <div class="before-after-container">
+      <h2 class="section-title">Nos Réalisations</h2>
+      <p class="section-subtitle">Découvrez la transformation de vos espaces verts</p>
+      
+      <div class="video-wrapper">
+        <video autoplay muted loop playinline="img3/vedeo.mp4">
+          <source src="img3/vedeo jardin.mp4" type="video/mp4">
+          Votre navigateur ne supporte pas la vidéo.
+        </video>
+      </div>
+    </div>
+  </section>
+     
+
+  <!-- VALEURS SECTION -->
+  <section class="values-section">
+    <div class="values-container">
+      <h2>Nos Valeurs</h2>
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fa-solid fa-leaf"></i>
+          </div>
+          <h3>Écologie</h3>
+          <p>Nous privilégions des pratiques respectueuses de l'environnement et des solutions durables.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <h3>Passion</h3>
+          <p>Notre amour pour le jardinage se reflète dans chaque projet que nous réalisons.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fa-solid fa-handshake"></i>
+          </div>
+          <h3>Confiance</h3>
+          <p>Nous construisons des relations durables basées sur la transparence et l'honnêteté.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fa-solid fa-medal"></i>
+          </div>
+          <h3>Excellence</h3>
+          <p>Nous visons la perfection dans chaque détail pour votre satisfaction totale.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section">
+    <div class="cta-content">
+      <h2>Prêt à Démarrer Votre Projet ?</h2>
+      <p>Notre équipe est à votre disposition pour donner vie à vos idées</p>
+      <div class="cta-buttons">
+        <a href="indix5.html" class="cta-btn primary">
+          <i class="fa-solid fa-phone"></i> Contactez-nous
+        </a>
+        <a href="indix3.html" class="cta-btn secondary">
+          <i class="fa-solid fa-seedling"></i> Voir le Catalogue
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!--footer-->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-box">
+        <h3>Contact</h3>
+        <p><i class="fa-solid fa-phone"></i> +212 647628897</p>
+        <p>✉️ GreenNest@gmail.com</p>
+        <div class="social">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-box">
+        <h3>Liens rapides</h3>
+        <ul>
+          <li><a href="index.html"><i class="fa-solid fa-home"></i> ACCUEIL</a></li>
+          <li><a href="indix2.html"><i class="fa-solid fa-helmet-safety"></i> SERVICES</a></li>
+          <li><a href="indix3.html"><i class="fa-solid fa-seedling"></i> CATALOGUE</a></li>
+          <li><a href="indix4.html"><i class="fa-solid fa-users"></i> ÉQUIPES</a></li>
+          <li><a href="indix5.html"><i class="fa-solid fa-phone"></i> CONTACT</a></li>
+        </ul>
+      </div>
+      <div class="footer-box">
+        <h3>Newsletter</h3>
+        <div class="subscribe">
+          <input type="email" placeholder="Votre email">
+          <button>S'abonner</button>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">© 2026 GreenNest - Tous droits réservés</p>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    // Burger Menu
+    const burgerBtn = document.getElementById('burgerBtn');
+    const navbar2 = document.getElementById('navbar2');
+    const overlay = document.getElementById('menuOverlay');
+
+    function openMenu() {
+      navbar2.classList.add('open');
+      burgerBtn.classList.add('active');
+      overlay.classList.add('show');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMenu() {
+      navbar2.classList.remove('open');
+      burgerBtn.classList.remove('active');
+      overlay.classList.remove('show');
+      document.body.style.overflow = '';
+    }
+
+    burgerBtn.addEventListener('click', () => {
+      navbar2.classList.contains('open') ? closeMenu() : openMenu();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && navbar2.classList.contains('open')) closeMenu();
+    });
+
+    // Scroll Animation
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.team-card, .value-card, .stat-box').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(30px)';
+      el.style.transition = 'all 0.6s ease';
+      observer.observe(el);
+    });
+
+    // Before/After Comparison Slider
+    function updateComparison(slider) {
+      const baSlider = slider.closest('.ba-slider');
+      const baAfter = baSlider.querySelector('.ba-after');
+      const value = slider.value;
+      baAfter.style.clipPath = `inset(0 0 0 ${value}%)`;
+    }
+  </script>
+
+</body>
+</html>

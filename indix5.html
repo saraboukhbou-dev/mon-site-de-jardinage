@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style5.css">
+</head>
+<body>
+<script src="chatbot-pepiniere.js"></script>
+ 
+  <!--bar-->
+  <div class="top-bar">
+    <div class="marquee">
+      <span class="sep">🚚Livraison gratuite partout au maroc</span>    
+      <span class="sep">🛒Achetez en toute confiance</span> 
+      <span class="sep">🎍Decouvrez nos meilleures offres- satisfaction garantie 100%</span>
+    </div>
+  </div>
+
+  <!--navbar-->
+  <div id="navbar1">
+    <img src="img/LOGO.png" alt="logo GreenNest">
+
+    <button class="burger-btn" id="burgerBtn" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div id="navbar2">
+      <ul>
+        <li><a href="index.html" onclick="closeMenu()"><i class="fa-solid fa-house-chimney"></i>ACCUEIL</a></li>
+        <li><a href="indix2.html" onclick="closeMenu()"><i class="fa-solid fa-helmet-safety"></i>SERVICE</a></li>
+        <li><a href="indix3.html" onclick="closeMenu()"><i class="fa-solid fa-seedling"></i>CATALOGUE</a></li>
+        <li><a href="indix4.html" onclick="closeMenu()"><i class="fa-solid fa-users"></i>ÉQUIPES</a></li>
+        <li><a href="indix5.html" onclick="closeMenu()"><i class="fa-solid fa-phone"></i>CONTACT</a></li>
+      </ul>
+    </div>
+
+    <div class="social-icons">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+  </div>
+
+  <div class="menu-overlay" id="menuOverlay" onclick="closeMenu()"></div>
+
+  <!-- HERO SECTION -->
+  <section class="contact-hero">
+    <div class="hero-overlay">
+      <h1>Contactez-Nous</h1>
+      <p>Notre équipe est à votre écoute pour tous vos projets d'aménagement paysager</p>
+    </div>
+  </section>
+
+  <!-- CONTACT INFO CARDS -->
+  <section class="contact-info-section">
+    <div class="contact-info-container">
+      <div class="info-card">
+        <div class="icon-circle">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+        <h3>Téléphone</h3>
+        <p>+212 647628897</p>
+        <p>+212 522 123 456</p>
+        <a href="tel:+212647628897" class="contact-link">Appelez-nous</a>
+      </div>
+
+      <div class="info-card">
+        <div class="icon-circle">
+          <i class="fa-solid fa-envelope"></i>
+        </div>
+        <h3>Email</h3>
+        <p>contact@GreenNest.ma</p>
+        <p>info@GreenNest.ma</p>
+        <a href="mailto:contact@GreenNest.ma" class="contact-link">Envoyez un email</a>
+      </div>
+
+      <div class="info-card">
+        <div class="icon-circle">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+        <h3>Adresse</h3>
+        <p>123 Rue des Fleurs</p>
+        <p>Casablanca, Maroc 20250</p>
+        <a href="#map" class="contact-link">Voir sur la carte</a>
+      </div>
+
+      <div class="info-card">
+        <div class="icon-circle">
+          <i class="fa-solid fa-clock"></i>
+        </div>
+        <h3>Horaires</h3>
+        <p>Lun - Sam: 8h00 - 19h00</p>
+        <p>Dimanche: 9h00 - 17h00</p>
+        <a href="#form" class="contact-link">Prendre RDV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM + MAP SECTION -->
+  <section class="form-map-section" id="form">
+    <div class="form-map-container">
+      
+      <!-- Contact Form -->
+      <div class="form-wrapper">
+        <h2>Envoyez-nous un Message</h2>
+        <p class="form-subtitle">Remplissez le formulaire ci-dessous et nous vous répondrons dans les plus brefs délais</p>
+        
+        <form id="contactForm" class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nom">Nom Complet *</label>
+              <input type="text" id="nom" name="nom" required placeholder="Votre nom">
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required placeholder="votre@email.com">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="telephone">Téléphone *</label>
+              <input type="tel" id="telephone" name="telephone" required placeholder="+212 6XX XXX XXX">
+            </div>
+            <div class="form-group">
+              <label for="sujet">Sujet</label>
+              <select id="sujet" name="sujet">
+                <option value="">Sélectionnez un sujet</option>
+                <option value="devis">Demande de devis</option>
+                <option value="conseil">Conseil jardinage</option>
+                <option value="entretien">Service d'entretien</option>
+                <option value="amenagement">Aménagement paysager</option>
+                <option value="pepiniere">Pépinière</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="6" required placeholder="Décrivez votre projet ou votre demande..."></textarea>
+          </div>
+
+          <div class="form-group checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" name="newsletter" id="newsletter">
+              <span>Je souhaite recevoir la newsletter de GreenNest</span>
+            </label>
+          </div>
+
+          <button type="submit" class="submit-btn">
+            <i class="fa-solid fa-paper-plane"></i>
+            Envoyer le Message
+          </button>
+
+          <div class="form-message" id="formMessage"></div>
+        </form>
+      </div>
+
+      <!-- Google Map -->
+      <div class="map-wrapper" id="map">
+        <h2>Notre Emplacement</h2>
+        <div class="map-container">
+          <!-- Google Maps Embed - Casablanca, Morocco -->
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d106447.67169347146!2d-7.6802226!3d33.5731104!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7cd4778aa113b%3A0xb06c1d84f310fd3!2sCasablanca%2C%20Morocco!5e0!3m2!1sen!2s!4v1234567890"
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <div class="map-info">
+          <p><i class="fa-solid fa-location-dot"></i> 123 Rue des Fleurs, Casablanca</p>
+          <a href="https://maps.google.com/?q=Casablanca,Morocco" target="_blank" class="directions-btn">
+            <i class="fa-solid fa-route"></i> Obtenir l'itinéraire
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="faq-section">
+    <div class="faq-container">
+      <h2>Questions Fréquentes</h2>
+      
+      <div class="faq-grid">
+        <div class="faq-item">
+          <div class="faq-question">
+            <i class="fa-solid fa-circle-question"></i>
+            <h3>Quels sont vos délais d'intervention ?</h3>
+          </div>
+          <p class="faq-answer">
+            Nous intervenons généralement sous 24-48h pour les urgences et sous une semaine 
+            pour les projets d'aménagement après étude de votre demande.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <i class="fa-solid fa-circle-question"></i>
+            <h3>Proposez-vous des devis gratuits ?</h3>
+          </div>
+          <p class="faq-answer">
+            Oui, tous nos devis sont gratuits et sans engagement. Nous nous déplaçons 
+            chez vous pour évaluer vos besoins et vous proposer la meilleure solution.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <i class="fa-solid fa-circle-question"></i>
+            <h3>Assurez-vous l'entretien après l'installation ?</h3>
+          </div>
+          <p class="faq-answer">
+            Absolument ! Nous proposons des contrats d'entretien mensuel, trimestriel 
+            ou annuel adaptés à vos besoins et à votre budget.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <i class="fa-solid fa-circle-question"></i>
+            <h3>Livrez-vous les plantes achetées en pépinière ?</h3>
+          </div>
+          <p class="faq-answer">
+            Oui, nous assurons la livraison gratuite partout au Maroc pour toute 
+            commande supérieure à 500 DH. Des frais minimes s'appliquent en dessous.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+   <!--footer-->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-box">
+        <h3>Contact</h3>
+        <p>📞 +212 647628897</p>
+        <p>✉️ GreenNest@gmail.com</p>
+        <div class="social">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-box">
+        <h3>Liens rapides</h3>
+        <ul>
+         <li><a href="index.html"><i class="fa-solid fa-home"></i> ACCUEIL</a></li>
+          <li><a href="indix2.html"><i class="fa-solid fa-helmet-safety"></i> SERVICES</a></li>
+          <li><a href="indix3.html"><i class="fa-solid fa-seedling"></i> CATALOGUE</a></li>
+          <li><a href="indix4.html"><i class="fa-solid fa-users"></i> ÉQUIPES</a></li>
+          <li><a href="indix5.html"><i class="fa-solid fa-phone"></i> CONTACT</a></li>
+        </ul>
+      </div>
+      <div class="footer-box">
+        <h3>Newsletter</h3>
+        <div class="subscribe">
+          <input type="email" placeholder="Votre email">
+          <button>S'abonner</button>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">© 2026 GreenNest.</p>
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // Burger Menu
+    const burgerBtn = document.getElementById('burgerBtn');
+    const navbar2 = document.getElementById('navbar2');
+    const overlay = document.getElementById('menuOverlay');
+
+    function openMenu() {
+      navbar2.classList.add('open');
+      burgerBtn.classList.add('active');
+      overlay.classList.add('show');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMenu() {
+      navbar2.classList.remove('open');
+      burgerBtn.classList.remove('active');
+      overlay.classList.remove('show');
+      document.body.style.overflow = '';
+    }
+
+    burgerBtn.addEventListener('click', () => {
+      navbar2.classList.contains('open') ? closeMenu() : openMenu();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && navbar2.classList.contains('open')) closeMenu();
+    });
+
+    // Contact Form Submission
+    const contactForm = document.getElementById('contactForm');
+    const formMessage = document.getElementById('formMessage');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      
+      // Simulate form submission
+      formMessage.className = 'form-message success';
+      formMessage.innerHTML = '<i class="fa-solid fa-circle-check"></i> Merci ! Votre message a été envoyé avec succès. Nous vous répondrons dans les plus brefs délais.';
+      
+      // Reset form after 2 seconds
+      setTimeout(() => {
+        contactForm.reset();
+        setTimeout(() => {
+          formMessage.className = 'form-message';
+          formMessage.innerHTML = '';
+        }, 3000);
+      }, 2000);
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Services - GreenNest</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <script src="chatbot-pepiniere.js"></script>
+  <!--bar-->
+  <div class="top-bar">
+    <div class="marquee">
+      <span class="sep">🚚Livraison gratuite partout au maroc</span>    
+      <span class="sep">🛒Achetez en toute confiance</span> 
+      <span class="sep">🎍Decouvrez nos meilleures offres- satisfaction garantie 100%</span>
+    </div>
+  </div>
+  <!--navbar-->
+  <div id="navbar1">
+    <img src="img/LOGO.png" alt="logo GreenNest">
+
+    <!-- Bouton Burger -->
+    <button class="burger-btn" id="burgerBtn" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div id="navbar2">
+      <ul>
+        <li><a href="index.html" onclick="closeMenu()"><i class="fa-solid fa-house-chimney"></i>ACCUEIL</a></li>
+        <li><a href="indix2.html" onclick="closeMenu()"><i class="fa-solid fa-helmet-safety"></i>SERVICES</a></li>
+        <li><a href="indix3.html" onclick="closeMenu()"><i class="fa-solid fa-seedling"></i>CATALOGUE</a></li>
+        <li><a href="indix4.html" onclick="closeMenu()"><i class="fa-solid fa-users"></i>ÉQUIPES</a></li>
+        <li><a href="indix5.html" onclick="closeMenu()"><i class="fa-solid fa-phone"></i>CONTACT</a></li>
+      </ul>
+    </div>
+
+    <div class="social-icons">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+  </div>
+
+  <!-- Overlay -->
+  <div class="menu-overlay" id="menuOverlay" onclick="closeMenu()"></div>
+
+  <!--nos service-->
+  <section class="service-hero">
+    <img src="img2/servicevente2.jpg" alt="Vente des plantes">
+    <div class="service-overlay">
+      <h2>NOS SERVICES</h2>
+      <p>
+        Chez GreenNest, nous mettons notre savoir-faire au service de 
+        vos espaces verts. De la vente de plantes à l'aménagement paysager, 
+        nous vous accompagnons à chaque étape pour créer 
+        un environnement naturel et harmonieux
+      </p>
+    </div>
+  </section>
+
+  <!--service vendres-->
+  <section class="service-details">
+    <div class="service-text">
+      <h3>Plantes, Arbres & Accessoires de Jardin</h3>
+      <p>
+        Nous proposons une large sélection de plantes soigneusement
+        cultivées et adaptées à différents environnements.
+        Que ce soit pour les jardins, les terrasses ou les espaces verts,
+        nous vous accompagnons avec des conseils professionnels.
+      </p>
+      <ul>
+        <li>Plantes d'ornement</li>
+        <li>Arbres fruitiers</li>
+        <li>Fleurs</li>
+        <li>Plantes aromatiques et médicinales</li>
+      </ul>
+    </div>
+
+    <div class="service-images-grid">
+      <img src="img2/venteplante.jpeg" alt="plantes">
+      <a href="catalogue" class="btn">En savoir plus
+        <i class="fa-solid fa-envelope learn-icon"></i>
+      </a>
+    </div>
+  </section>
+
+  <!--paysage-->
+  <section>
+    <div class="paysage-details">
+      <div class="paysage-text">
+        <h3>Aménagement Paysager</h3>
+        <p>Nous vous accompagnons dans la création et l'aménagement de vos espaces verts, que ce soit pour jardins privés, villas, terrasses ou espaces professionnels.</p>
+        <p><strong>Notre équipe vous propose :</strong></p>
+
+        <ul class="services-list">
+          <li>
+            <i class="fa-solid fa-pencil-ruler"></i>
+            <div>
+              <h4>Étude & Conception</h4>
+              <p>Analyse complète de votre espace avec proposition d'un plan adapté à vos besoins et à votre budget.</p>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-seedling"></i>
+            <div>
+              <h4>Sélection des Plantes</h4>
+              <p>Choix de plantes adaptées au climat, au sol et à l'exposition pour garantir une croissance durable.</p>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-tree"></i>
+            <div>
+              <h4>Plantation Professionnelle</h4>
+              <p>Mise en terre d'arbres, arbustes et fleurs avec techniques adaptées pour un résultat harmonieux.</p>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-leaf"></i>
+            <div>
+              <h4>Installation de Gazon</h4>
+              <p>Préparation du terrain et pose de gazon naturel pour un rendu vert et uniforme.</p>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-droplet"></i>
+            <div>
+              <h4>Système d'Irrigation</h4>
+              <p>Installation de systèmes d'arrosage efficaces pour optimiser la consommation d'eau.</p>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-hand-holding-heart"></i>
+            <div>
+              <h4>Conseils & Entretien</h4>
+              <p>Accompagnement et recommandations pour maintenir votre jardin en parfait état toute l'année.</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="ahref">
+          <a href="EQUIPES" class="button">En savoir plus 
+            <i class="fa-solid fa-envelope learn-icon"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="delivery">
+    <div class="delivery-container">
+      <!-- IMAGE -->
+      <div class="delivery-image">
+        <img src="img2/livraisonnn.png" alt="Service de livraison">
+      </div>
+
+      <!-- TEXT -->
+      <div class="delivery-content">
+        <span class="subtitle">Service de livraison</span>
+        <h2>Livraison rapide et sécurisée</h2>
+        <p>
+          Nous offrons un service de livraison rapide, fiable et sécurisé 
+          pour que vos commandes arrivent à temps et en parfait état. 
+          Profitez d'un suivi facile et d'un support disponible 24h/24.
+        </p>
+        <div class="lists">
+          <ul class="delivery-features">
+            <li>✔ Livraison le jour même</li>
+            <li>✔ Emballage sécurisé</li>
+          </ul>
+          <ul class="delivery-features">
+            <li>✔ Suivi de commande facile</li>
+            <li>✔ Support client 24/7</li>
+          </ul>
+        </div>
+        <a href="indix5.html" class="delivery-btn">Contactez-nous</a>
+      </div>
+    </div>
+  </section>
+
+  <!--conseils-->
+  <section class="services">
+    <div class="services-container">
+      <div class="left-part">
+        <div class="service-image">
+          <img src="img2/conseils .jpeg" alt="Conseils et entretien">
+        </div>
+      </div>
+
+      <div class="service-list">
+        <div class="service active">
+          <h3>Conseils et Entretien</h3>
+          <p>
+            Chez GreenNest, nous vous offrons des conseils pratiques pour
+            prendre soin de vos plantes. Nous vous aidons à comprendre
+            les besoins de chaque plante : arrosage, exposition au soleil,
+            choix du sol et fertilisation pour garantir leur bonne santé.
+          </p>
+        </div>
+        <div class="service">
+          <h4>Entretien du Jardin</h4>
+        </div>
+        <div class="service">
+          <h4>Plantation & Rempotage</h4>
+        </div>
+        <div class="service">
+          <h4>Aménagement Paysager</h4>
+        </div>
+        <div class="service">
+          <h4>Préparation Saisonnière</h4>
+        </div>
+      </div>
+    </div>
+
+    <div class="services-header">
+      <a href="indix4.html" class="view-all">View All →</a>
+    </div>
+  </section>
+ <!--footer-->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-box">
+        <h3>Contact</h3>
+        <p>📞 +212 647628897</p>
+        <p>✉️ GreenNest@gmail.com</p>
+        <div class="social">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-box">
+        <h3>Liens rapides</h3>
+        <ul>
+         <li><a href="index.html"><i class="fa-solid fa-home"></i> ACCUEIL</a></li>
+          <li><a href="indix2.html"><i class="fa-solid fa-helmet-safety"></i> SERVICES</a></li>
+          <li><a href="indix3.html"><i class="fa-solid fa-seedling"></i> CATALOGUE</a></li>
+          <li><a href="indix4.html"><i class="fa-solid fa-users"></i> ÉQUIPES</a></li>
+          <li><a href="indix5.html"><i class="fa-solid fa-phone"></i> CONTACT</a></li>
+        </ul>
+      </div>
+      <div class="footer-box">
+        <h3>Newsletter</h3>
+        <div class="subscribe">
+          <input type="email" placeholder="Votre email">
+          <button>S'abonner</button>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">© 2026 GreenNest.</p>
+  </footer>
+
+  <!-- JAVASCRIPT BURGER MENU -->
+  <script>
+    const burgerBtn = document.getElementById('burgerBtn');
+    const navbar2 = document.getElementById('navbar2');
+    const overlay = document.getElementById('menuOverlay');
+
+    function openMenu() {
+      navbar2.classList.add('open');
+      burgerBtn.classList.add('active');
+      overlay.classList.add('show');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMenu() {
+      navbar2.classList.remove('open');
+      burgerBtn.classList.remove('active');
+      overlay.classList.remove('show');
+      document.body.style.overflow = '';
+    }
+
+    burgerBtn.addEventListener('click', () => {
+      navbar2.classList.contains('open') ? closeMenu() : openMenu();
+    });
+
+    // Close with Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeMenu();
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenNest</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+<script src="chatbot-pepiniere.js"></script>
+  <!--bar-->
+  <div class="top-bar">
+    <div class="marquee">
+      <span class="sep">🚚Livraison gratuite partout au maroc</span>    
+      <span class="sep">🛒Achetez en toute confiance</span> 
+      <span class="sep">🎍Decouvrez nos meilleures offres- satisfaction garantie 100%</span>
+    </div>
+  </div>
+
+  <!--navbar-->
+  <div id="navbar1">
+    <img src="img/LOGO.png" alt="logo" width="100">
+
+    <!-- Bouton burger -->
+    <button class="burger-btn" id="burgerBtn" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div id="navbar2">
+      <ul>
+        <li><a href="index.html" onclick="closeMenu()"><i class="fa-solid fa-house-chimney"></i>ACCEUILLE</a></li>
+        <li><a href="indix2.html" onclick="closeMenu()"><i class="fa-solid fa-helmet-safety"></i>SERVICE</a></li>
+        <li><a href="indix3.html" onclick="closeMenu()"><i class="fa-solid fa-seedling"></i>CATALOGUE</a></li>
+        <li><a href="indix4.html" onclick="closeMenu()"><i class="fa-solid fa-users"></i>EQUIPES</a></li>
+        <li><a href="indix5.html" onclick="closeMenu()"><i class="fa-solid fa-phone"></i>CONTACT</a></li>
+      </ul>
+    </div>
+
+    <div class="social-icons">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+  </div>
+
+  <!-- Overlay pour fermer le menu en cliquant dehors -->
+  <div class="menu-overlay" id="menuOverlay" onclick="closeMenu()"></div>
+
+  <!--heroo-->  
+  <section class="hero">
+    <div class="hero-text">
+      <h1>GreenNest</h1>
+      <p class="subtitle">Votre pépinière & service de jardinage</p>
+      <p class="paragraphe">
+        GreenNest est une marque spécialisée dans la vente de plantes naturelles
+        de qualité ainsi que dans les services de jardinage et d'aménagement paysager.
+        Nous proposons une large sélection de plantes adaptées aux jardins, aux maisons
+        et aux espaces professionnels, tout en accompagnant nos clients dans la création,
+        l'entretien et la valorisation de leurs espaces verts. Grâce à une
+        équipe passionnée et des solutions sur mesure, GreenNest transforme chaque
+        espace en un environnement harmonieux, vivant et respectueux de la nature.
+      </p>
+    </div>
+    <div class="hero-image">
+      <img src="img/jardinage.png" alt="Service de jardinage GreenNest">
+    </div>
+  </section>
+
+  <!--service-->
+  <section id="service">
+    <div id="service-text">
+      <h2 class="service-title">NOS SERVICES</h2>
+    </div>
+    <div class="service-options">
+      <div class="image-service">
+        <img src="img/ventes des plantes service.jpg" alt="vendre">
+        <h3>Vente de plantes</h3>
+        <p>Plantes d'intérieur et d'extérieur de qualité.</p>
+        <a href="indix2.html" class="btn">En savoir plus <i class="fa-solid fa-envelope learn-icon"></i></a>
+      </div>
+      <div class="image-service">
+        <img src="img/service de aménagements.jpg" alt="paysage">
+        <h3>Aménagement paysager</h3>
+        <p>Création et organisation des espaces verts.</p>
+        <a href="indix2.html" class="btn">En savoir plus <i class="fa-solid fa-envelope learn-icon"></i></a>
+      </div>
+      <div class="image-service">
+        <img src="img/service de la livraison.jpg" alt="livraison">
+        <h3>Livraison rapide</h3>
+        <p>Livraison rapide et sécurisée à votre porte.</p>
+        <a href="indix2.html" class="btn">En savoir plus <i class="fa-solid fa-envelope learn-icon"></i></a>
+      </div>
+      <div class="image-service">
+        <img src="img/conseils service.jpg" alt="conseils">
+        <h3>Conseils & Entretien</h3>
+        <p>Accompagnement par des experts et spécialistes.</p>
+        <a href="indix2.html" class="btn">En savoir plus <i class="fa-solid fa-envelope learn-icon"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!--catalogue-->
+  <section id="CATALOGUE">
+    <div id="catalogue-text">
+      <h2 class="catalogue-title">CATALOGUE</h2>
+    </div>
+    <div id="CATALOGUE-OPTION">
+      <div class="image-catalogie">
+        <h3>ARBRES & ARBUSTES</h3>
+        <img src="img/ARBREA ARBUSTES.png" alt="arbres">
+        <a href="indix3.html" class="btn">En savoir plus <i class="fa-solid fa-envelope learn-icon"></i></a>
+      </div>
+      <div class="image-catalogie">
+        <h3>ARBRES FRUITS</h3>
+        <img src="img/ARBRES FRUITS.png" alt="fruits">
+        <a href="indix3.html" class="btn">En savoir plus <i class="fa-solid fa-envelope learn-icon"></i></a>
+      </div>
+      <div class="image-catalogie">
+        <h3>FLEURS</h3>
+        <img src="img/FLEURS.png" alt="FLEURS">
+        <a href="indix3.html" class="btn">En savoir plus <i class="fa-solid fa-envelope learn-icon"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!--equipes-->
+  <section id="EQUIPES">
+    <div class="equipe-container">
+      <div id="IMAGE-EQUIPE">
+        <img src="img/jardinage equipes.jpg">
+      </div>
+      <div id="equipes-title">
+        <h2>👨‍🌾 Notre équipe</h2>
+        <p class="paragraphe2">Notre équipe est composée de professionnels passionnés par les plantes et l'aménagement paysager.
+          Grâce à leur savoir-faire et leur expérience sur le terrain, ils vous accompagnent dans
+          la création et l'entretien d'espaces verts harmonieux, durables et adaptés à vos besoins.
+        </p>
+        <a href="indix4.html" class="btn">Découvrir l'équipe <i class="fa-solid fa-user-gear"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!--CHATBOT-->
+  <section class="chatbot-home">
+    <div class="CHATBOT">
+      <div id="IMAGE-CHATBOT">
+        <img src="img/CHATBOT CONVERSATION.png">
+      </div>
+      <div class="chatbot-box">
+        <i class="fa-solid fa-robot"></i>
+        <h2>Assistant intelligent</h2>
+        <p>
+          Notre chatbot est là pour vous aider à découvrir toutes nos plantes,
+          arbustes et services d'aménagement paysager. Posez-lui vos questions et obtenez
+          des réponses instantanément, explorez notre catalogue ou contactez-nous facilement,
+          tout cela directement depuis cette fenêtre de discussion pratique.
+        </p>
+        <a href="chatbot" class="btn">Discuter maintenant</a>
+      </div>
+    </div>
+  </section>
+
+  <!--contact-->
+  <section id="contact">
+    <div class="contact-container">
+      <div class="contact-info">
+        <h2>📬 Contactez-nous</h2>
+        <p>Vous avez une question ? Envoyez-nous un message et nous vous répondrons rapidement.</p>
+        <ul>
+          <li>📍 Adresse: 123 Rue des Plantes, Casablanca</li>
+          <li>📞 Téléphone: +212 6 47 62 88 97</li>
+          <li>✉ Email: contact@GreenNest.ma</li>
+        </ul>
+      </div>
+      <div class="contact-form">
+        <form>
+          <input type="text" placeholder="Votre nom" required>
+          <input type="email" placeholder="Votre email" required>
+          <textarea placeholder="Votre message" required></textarea>
+          <button type="submit">Envoyer</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!--footer-->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-box">
+        <h3>Contact</h3>
+        <p>📞 +212 647628897</p>
+        <p>✉️ GreenNest@gmail.com</p>
+        <div class="social">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-box">
+        <h3>Liens rapides</h3>
+        <ul>
+         <li><a href="index.html"><i class="fa-solid fa-home"></i> ACCUEIL</a></li>
+          <li><a href="indix2.html"><i class="fa-solid fa-helmet-safety"></i> SERVICES</a></li>
+          <li><a href="indix3.html"><i class="fa-solid fa-seedling"></i> CATALOGUE</a></li>
+          <li><a href="indix4.html"><i class="fa-solid fa-users"></i> ÉQUIPES</a></li>
+          <li><a href="indix5.html"><i class="fa-solid fa-phone"></i> CONTACT</a></li>
+        </ul>
+      </div>
+      <div class="footer-box">
+        <h3>Newsletter</h3>
+        <div class="subscribe">
+          <input type="email" placeholder="Votre email">
+          <button>S'abonner</button>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">© 2026 GreenNest.</p>
+  </footer>
+
+  <!-- ═══ JAVASCRIPT BURGER MENU ═══ -->
+  <script>
+    const burgerBtn  = document.getElementById('burgerBtn');
+    const navbar2    = document.getElementById('navbar2');
+    const overlay    = document.getElementById('menuOverlay');
+
+    function openMenu() {
+      navbar2.classList.add('open');
+      burgerBtn.classList.add('active');
+      overlay.classList.add('show');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMenu() {
+      navbar2.classList.remove('open');
+      burgerBtn.classList.remove('active');
+      overlay.classList.remove('show');
+      document.body.style.overflow = '';
+    }
+
+    burgerBtn.addEventListener('click', () => {
+      navbar2.classList.contains('open') ? closeMenu() : openMenu();
+    });
+
+    // Fermer avec la touche Échap
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeMenu();
+    });
+  </script>
+
+
+
+
+
+
+
+</body>
+</html>
